@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Last Lesson</title>
+    <script>
+      // SPA redirect for static file hosting (nginx, Apache, etc.)
+      // When nginx serves a 404, redirect to /#/path so HashRouter handles it
+      (function() {
+        var path = window.location.pathname;
+        var search = window.location.search;
+        var hash = window.location.hash;
+        // Redirect to root with hash-based path
+        window.location.replace('/' + '#' + path + search + hash);
+      })();
+    </script>
+  </head>
+  <body></body>
+</html>
